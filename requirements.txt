@@ -1,0 +1,5 @@
+streamlit
+pandas
+openpyxl
+youtube-comment-downloader
+requests
